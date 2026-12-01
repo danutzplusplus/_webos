@@ -1,0 +1,10 @@
+{
+  "id": "com.brave.youtube.service",
+  "description": "Brave Shields: adblock-rust engine with Brave's default filter lists",
+  "services": [
+    {
+      "name": "com.brave.youtube.service",
+      "description": "Ad and tracker blocking resources for YouTube"
+    }
+  ]
+}

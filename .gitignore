@@ -1,0 +1,13 @@
+# Portable toolchain (see README "Toolchain")
+kits/
+# uBO checkout used by tools/fetch-lists.js
+.cache/
+# Build output
+dist/
+rust/target/
+service/pkg/
+# Runtime data written by the service when run on a PC
+service/data/
+# e2e screenshots
+*.png
+!app/img/*.png

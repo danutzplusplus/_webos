@@ -1,0 +1,15 @@
+{
+  "id": "com.brave.youtube",
+  "version": "0.1.0",
+  "vendor": "Brave (unofficial build)",
+  "type": "web",
+  "main": "index.html",
+  "title": "YouTube (Brave Shields)",
+  "icon": "img/icon.png",
+  "largeIcon": "img/largeIcon.png",
+  "bgColor": "#0f0f0f",
+  "resolution": "1920x1080",
+  "disableBackHistoryAPI": true,
+  "handlesRelaunch": true,
+  "requiredACG": ["application.launcher"]
+}

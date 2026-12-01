@@ -1,0 +1,7 @@
+{
+  "name": "com.brave.youtube.service",
+  "version": "0.1.0",
+  "description": "Brave Shields engine (adblock-rust) for the YouTube webOS app",
+  "main": "index.js",
+  "private": true
+}

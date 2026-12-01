@@ -1,0 +1,22 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>YouTube (Brave Shields)</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0f0f0f; color: #f1f1f1;
+    font-family: "LG Smart UI", "Roboto", sans-serif; }
+  .splash { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 24px; }
+  .splash img { width: 160px; height: 160px; }
+  .splash p { font-size: 32px; opacity: .8; margin: 0; }
+</style>
+</head>
+<body>
+<div class="splash"><img src="img/largeIcon.png" alt=""><p>Loading YouTube…</p></div>
+<script>
+  // WAM injects webOSUserScripts/userScript.js into every page this app opens,
+  // including youtube.com, so the ad pruning comes along with the redirect.
+  location.replace('https://www.youtube.com/tv');
+</script>
+</body>
+</html>

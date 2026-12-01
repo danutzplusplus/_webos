@@ -10,8 +10,8 @@ crate-type = ["cdylib", "rlib"]
 
 [dependencies]
 # Same engine Brave ships (components/brave_shields/core/common/adblock/rs),
-# taken from the copy vendored in this repo.
-adblock = { path = "../../../third_party/rust/chromium_crates_io/vendor/adblock-v0_13", default-features = false, features = ["full-regex-handling", "embedded-domain-resolver", "single-thread"] }
+# copied unmodified from third_party/rust/chromium_crates_io/vendor/.
+adblock = { path = "../vendor/adblock-v0_13", default-features = false, features = ["full-regex-handling", "embedded-domain-resolver", "single-thread"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 # Must match the installed wasm-bindgen CLI.

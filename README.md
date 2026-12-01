@@ -1,9 +1,9 @@
 # YouTube with Brave Shields for LG webOS TV
 
 A webOS TV app (webOS 24/25) that opens YouTube's TV interface (`youtube.com/tv`) and blocks its ads with
-**Brave's own ad-block engine**, [adblock-rust](https://github.com/brave/adblock-rust). It uses the copy vendored in this
-repo at `third_party/rust/chromium_crates_io/vendor/adblock-v0_13`, loaded with the default filter lists Brave Shields
-uses.
+**Brave's own ad-block engine**, [adblock-rust](https://github.com/brave/adblock-rust). It uses an unmodified copy of the crate Brave
+vendors at `third_party/rust/chromium_crates_io/vendor/adblock-v0_13`, kept in `rust/vendor/` so `_webos` builds on its
+own, loaded with the default filter lists Brave Shields uses.
 
 - [Why not the Brave browser itself?](#why-not-the-brave-browser-itself)
 - [Architecture](#architecture)
@@ -85,6 +85,7 @@ _webos/
     lists/                 bundled snapshot: Brave default lists, resources.json, manifest.json
     pkg/                   GENERATED adblock-rust wasm + JS glue
   rust/adblock-wasm/       wasm-bindgen wrapper over the vendored adblock-rust
+  rust/vendor/adblock-v0_13/   unmodified copy of Brave's vendored adblock-rust 0.13.6
   tools/
     fetch-lists.js         downloads Brave's default lists (from Brave's list_catalog.json) and assembles resources
     ubo-resources.js       reads uBO scriptlets/redirects statically, as brave-core-crx-packager does (no uBO code runs)

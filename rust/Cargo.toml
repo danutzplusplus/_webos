@@ -1,6 +1,8 @@
 [workspace]
 resolver = "2"
 members = ["adblock-wasm"]
+# Vendored crates are path dependencies, not workspace members.
+exclude = ["vendor"]
 
 [profile.release]
 opt-level = "s"
